@@ -1,0 +1,456 @@
+{
+  "name": "conversion_fixture",
+  "version": "0.1.0",
+  "gleam-version-constraint": null,
+  "modules": {
+    "custom": {
+      "documentation": [],
+      "type-aliases": {},
+      "types": {
+        "Choice": {
+          "documentation": null,
+          "deprecation": null,
+          "parameters": 1,
+          "constructors": [
+            {
+              "documentation": null,
+              "name": "Nothing",
+              "parameters": [],
+              "deprecation": null
+            },
+            {
+              "documentation": null,
+              "name": "One",
+              "parameters": [
+                {
+                  "label": null,
+                  "type": {
+                    "kind": "variable",
+                    "id": 0
+                  }
+                }
+              ],
+              "deprecation": null
+            },
+            {
+              "documentation": null,
+              "name": "Mixed",
+              "parameters": [
+                {
+                  "label": null,
+                  "type": {
+                    "kind": "variable",
+                    "id": 0
+                  }
+                },
+                {
+                  "label": null,
+                  "type": {
+                    "kind": "variable",
+                    "id": 0
+                  }
+                },
+                {
+                  "label": "label",
+                  "type": {
+                    "kind": "named",
+                    "name": "String",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                }
+              ],
+              "deprecation": null
+            }
+          ]
+        },
+        "EmptyRecord": {
+          "documentation": null,
+          "deprecation": null,
+          "parameters": 0,
+          "constructors": [
+            {
+              "documentation": null,
+              "name": "EmptyRecord",
+              "parameters": [],
+              "deprecation": null
+            }
+          ]
+        },
+        "Large": {
+          "documentation": null,
+          "deprecation": null,
+          "parameters": 0,
+          "constructors": [
+            {
+              "documentation": null,
+              "name": "Large",
+              "parameters": [
+                {
+                  "label": null,
+                  "type": {
+                    "kind": "named",
+                    "name": "Int",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                },
+                {
+                  "label": null,
+                  "type": {
+                    "kind": "named",
+                    "name": "Int",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                },
+                {
+                  "label": null,
+                  "type": {
+                    "kind": "named",
+                    "name": "Int",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                },
+                {
+                  "label": null,
+                  "type": {
+                    "kind": "named",
+                    "name": "Int",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                },
+                {
+                  "label": null,
+                  "type": {
+                    "kind": "named",
+                    "name": "Int",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                },
+                {
+                  "label": null,
+                  "type": {
+                    "kind": "named",
+                    "name": "Int",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                },
+                {
+                  "label": null,
+                  "type": {
+                    "kind": "named",
+                    "name": "Int",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                },
+                {
+                  "label": null,
+                  "type": {
+                    "kind": "named",
+                    "name": "Int",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                },
+                {
+                  "label": null,
+                  "type": {
+                    "kind": "named",
+                    "name": "Int",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                },
+                {
+                  "label": null,
+                  "type": {
+                    "kind": "named",
+                    "name": "Int",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                }
+              ],
+              "deprecation": null
+            }
+          ]
+        },
+        "Record": {
+          "documentation": null,
+          "deprecation": null,
+          "parameters": 0,
+          "constructors": [
+            {
+              "documentation": null,
+              "name": "Record",
+              "parameters": [
+                {
+                  "label": "name",
+                  "type": {
+                    "kind": "named",
+                    "name": "String",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                },
+                {
+                  "label": "count",
+                  "type": {
+                    "kind": "named",
+                    "name": "Int",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                }
+              ],
+              "deprecation": null
+            }
+          ]
+        },
+        "RustNames": {
+          "documentation": null,
+          "deprecation": null,
+          "parameters": 0,
+          "constructors": [
+            {
+              "documentation": null,
+              "name": "RustNames",
+              "parameters": [
+                {
+                  "label": "self",
+                  "type": {
+                    "kind": "named",
+                    "name": "Int",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                },
+                {
+                  "label": "match",
+                  "type": {
+                    "kind": "named",
+                    "name": "String",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                },
+                {
+                  "label": "ctx",
+                  "type": {
+                    "kind": "named",
+                    "name": "String",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                },
+                {
+                  "label": "value",
+                  "type": {
+                    "kind": "named",
+                    "name": "Int",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": []
+                  }
+                }
+              ],
+              "deprecation": null
+            }
+          ]
+        },
+        "Tree": {
+          "documentation": null,
+          "deprecation": null,
+          "parameters": 1,
+          "constructors": [
+            {
+              "documentation": null,
+              "name": "Leaf",
+              "parameters": [
+                {
+                  "label": null,
+                  "type": {
+                    "kind": "variable",
+                    "id": 0
+                  }
+                }
+              ],
+              "deprecation": null
+            },
+            {
+              "documentation": null,
+              "name": "Branch",
+              "parameters": [
+                {
+                  "label": null,
+                  "type": {
+                    "kind": "named",
+                    "name": "List",
+                    "package": "",
+                    "module": "gleam",
+                    "parameters": [
+                      {
+                        "kind": "named",
+                        "name": "Tree",
+                        "package": "conversion_fixture",
+                        "module": "custom",
+                        "parameters": [
+                          {
+                            "kind": "variable",
+                            "id": 0
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ],
+              "deprecation": null
+            }
+          ]
+        },
+        "Wrapper": {
+          "documentation": null,
+          "deprecation": null,
+          "parameters": 1,
+          "constructors": [
+            {
+              "documentation": null,
+              "name": "Wrapper",
+              "parameters": [
+                {
+                  "label": "value",
+                  "type": {
+                    "kind": "variable",
+                    "id": 0
+                  }
+                }
+              ],
+              "deprecation": null
+            }
+          ]
+        }
+      },
+      "constants": {},
+      "functions": {
+        "identity": {
+          "documentation": null,
+          "deprecation": null,
+          "implementations": {
+            "gleam": true,
+            "uses-erlang-externals": false,
+            "uses-javascript-externals": false,
+            "can-run-on-erlang": true,
+            "can-run-on-javascript": true
+          },
+          "parameters": [
+            {
+              "label": null,
+              "type": {
+                "kind": "variable",
+                "id": 0
+              }
+            }
+          ],
+          "return": {
+            "kind": "variable",
+            "id": 0
+          }
+        },
+        "pair": {
+          "documentation": null,
+          "deprecation": null,
+          "implementations": {
+            "gleam": true,
+            "uses-erlang-externals": false,
+            "uses-javascript-externals": false,
+            "can-run-on-erlang": true,
+            "can-run-on-javascript": true
+          },
+          "parameters": [
+            {
+              "label": null,
+              "type": {
+                "kind": "named",
+                "name": "Int",
+                "package": "",
+                "module": "gleam",
+                "parameters": []
+              }
+            },
+            {
+              "label": null,
+              "type": {
+                "kind": "named",
+                "name": "Int",
+                "package": "",
+                "module": "gleam",
+                "parameters": []
+              }
+            }
+          ],
+          "return": {
+            "kind": "tuple",
+            "elements": [
+              {
+                "kind": "named",
+                "name": "Int",
+                "package": "",
+                "module": "gleam",
+                "parameters": []
+              },
+              {
+                "kind": "named",
+                "name": "Int",
+                "package": "",
+                "module": "gleam",
+                "parameters": []
+              }
+            ]
+          }
+        },
+        "zero": {
+          "documentation": null,
+          "deprecation": null,
+          "implementations": {
+            "gleam": true,
+            "uses-erlang-externals": false,
+            "uses-javascript-externals": false,
+            "can-run-on-erlang": true,
+            "can-run-on-javascript": true
+          },
+          "parameters": [],
+          "return": {
+            "kind": "named",
+            "name": "Int",
+            "package": "",
+            "module": "gleam",
+            "parameters": []
+          }
+        }
+      }
+    }
+  }
+}
